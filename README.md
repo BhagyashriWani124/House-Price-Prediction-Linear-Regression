@@ -203,3 +203,8 @@ GitHub: [BhagyashriWani124](https://github.com/BhagyashriWani124)
 
 ⭐ If you find this project useful for learning basic Machine Learning, feel free to explore the notebook and experiment with the model.
 
+## License
+
+This project is licensed under the MIT License.
+See the LICENSE file for details.
+
